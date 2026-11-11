@@ -1,26 +1,20 @@
-# Rexelle Roofers
+---
 
-Website for Rexelle Roofers, featuring residential roof restoration services, an interactive roofing gallery, a guided quote journey, and a working lead-collection assistant.
+### Built with creativity by Uncle T Media
 
-This project was built with [Lovable](https://lovable.dev).
+Thank you for downloading this project!
 
-**Live app**: https://jadecoroof.lovable.app
+We create modern, creative, and customizable website templates to help businesses and individuals establish their online presence.
 
-## Build with Lovable
+**Need help customizing this template or building something unique? We'd love to hear from you!**
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7d45c44b-b289-4031-a77b-7d7baf871198).
+- **Website:** https://uncletmedia.com
+- **Email:** support@unclemedia.com
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+If you use this template, have questions, or need a custom website, feel free to get in touch. We'd be happy to work with you!
 
-## Development
+**Uncle T Media — You Choose. We Create. Everyone Grows.**
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+*Let's build something great together.*
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+© 2026 Uncle T Media. All rights reserved.
