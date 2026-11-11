@@ -1,0 +1,12 @@
+# Website first version
+- [x] Build polished website pages, roofing images, filtered gallery and comparison.
+- [x] Build shared secure lead submission and quote form.
+- [x] Build complete guided enquiry assistant.
+- [x] Verify desktop/mobile, validation and saved form/chatbot leads.
+- [ ] Configure and test notification emails — blocked by sender-domain setup and verification by owner.
+- [x] Verify mobile-first gallery, quote form and chatbot.
+- [x] Add honest trust-detail spaces.
+- [ ] Publish genuine testimonials, licensing, insurance and guarantees — blocked by verified business details.
+- [x] Improve chatbot keyboard navigation, screen-reader labels and focus handling.
+- [x] Announce incoming chatbot questions and loading states to screen readers.
+- [ ] Verify WhatsApp destination — owner must confirm the number is registered.

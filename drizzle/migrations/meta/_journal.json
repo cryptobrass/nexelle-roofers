@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1791864734804,
+      "tag": "0000_roofing_lead_collection",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1791865250155,
+      "tag": "0001_restrict_roofing_lead_grants",
+      "breakpoints": true
+    }
+  ]
+}
