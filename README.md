@@ -8,8 +8,9 @@ We create modern, creative, and customizable website templates to help businesse
 
 **Need help customizing this template or building something unique? We'd love to hear from you!**
 
-- **Website:** https://uncletmedia.com
-- **Email:** support@unclemedia.com
+**Website:** https://www.uncletmedia.com
+**Email:** info@uncletmedia.com
+**Telegram:** @uncletmedia747
 
 If you use this template, have questions, or need a custom website, feel free to get in touch. We'd be happy to work with you!
 
