@@ -630,6 +630,10 @@ input::placeholder, textarea::placeholder { color: oklch(0.53 0.02 177); }
   .services-grid { gap: 18px; }
   .service-card-copy { padding-inline: 20px; }
 }
+@media (max-width: 1320px) {
+  .main-nav { grid-template-columns: auto minmax(0, 1fr) auto; gap: 20px; }
+  .header-phone { display: none; }
+}
 @media (max-width: 900px) {
   .container { width: calc(100% - 52px); }
   .topbar { display: none; }
