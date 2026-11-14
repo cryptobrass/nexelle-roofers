@@ -647,6 +647,16 @@ input::placeholder, textarea::placeholder { color: oklch(0.53 0.02 177); }
   .trust-strip .container > div { gap: 8px; font-size: 14px; }
   .trust-strip svg { width: 20px; }
 }
+@media (max-width: 1050px) {
+  .main-nav { grid-template-columns: minmax(0, 1fr) auto; height: 78px; gap: 12px; }
+  .desktop-nav, .header-quote { display: none; }
+  .mobile-menu-button { display: inline-flex; width: 46px; height: 46px; border-radius: 50%; }
+  .mobile-nav { max-height: calc(100dvh - 78px); overflow-y: auto; padding: 8px 20px 18px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); box-shadow: 0 18px 28px oklch(0.2 0.025 177 / 8%); }
+  .mobile-nav > a { min-height: 50px; display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid oklch(0.23 0.026 177 / 8%); color: var(--foreground); font-size: 19px; }
+  .mobile-nav > a:last-child { color: var(--copper-text); font-weight: 700; }
+  .mobile-nav > a.nav-active { color: var(--copper-text); font-weight: 700; }
+  .mobile-nav svg { width: 17px; }
+}
 @media (max-width: 700px) {
   html { scroll-padding-top: 82px; }
   .container { width: calc(100% - 40px); }
